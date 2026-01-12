@@ -1,0 +1,14 @@
+name: hello-selfhosted
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: [self-hosted, windows, x64]
+    steps:
+      - name: whoami
+        shell: pwsh
+        run: |
+          whoami
+          hostname
+          Get-Date
